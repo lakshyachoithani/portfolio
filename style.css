@@ -1,0 +1,379 @@
+html {
+    scroll-behavior: smooth; 
+    scroll-snap-type: y mandatory; 
+}
+
+body {
+    height: 500vh;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    background-color: #e7dfd8;
+    color: #231f20;
+}
+
+
+.navbar a {
+    padding: 80px 70px 60px 70px;
+    color: #231f20;
+    text-decoration: none;
+    font-size: 117%;
+    margin: 0 20px 20px 20px;
+}
+
+.navbar a:hover {
+    border-top: 2px solid #003161;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.introduction {
+    width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    border: #231f20 1px solid;;
+}
+
+#name {
+    font-size: 350%;
+    font-weight: 650;
+
+
+}
+
+#bio {
+
+    font-size: 200%;
+    font-weight: 450;
+}
+
+.text-intro {
+    width: 700px;
+    margin-left: 40px;
+}
+
+.image-intro {
+
+    width: 600px;
+    height: 700px;
+    overflow: hidden;
+    border: #231f20 1px solid;
+
+
+}
+
+.image-intro img {
+    transform: scale(1.4);
+    width: 600px;
+
+}
+
+.intro-connect a img {
+    width: 40px;
+    height: 40px;
+    padding: 6px;
+    margin-top: 235px;
+    padding-left: 0px;
+}
+
+#firstpage {
+    padding: 10px;
+    margin-bottom: 200px;
+}
+
+#secondpage {
+    width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    border: #231f20 1px solid;
+    
+}
+
+
+.skills h2 {
+    font-weight: 650;
+    font-size: 350%;
+    padding-left: 40px;
+    margin-bottom: 150px;
+}
+
+#graph .skill {
+    width: 1000px;
+    border: 1px #231f20 solid;
+    height: 30px;
+    margin: 12px 40px 12px 40px;
+}
+
+#p85 {
+    height: 30px;
+    width: 850px;
+    background-color: #003161;
+}
+
+#p75 {
+    height: 30px;
+    width: 750px;
+    background-color: #003161;
+}
+
+#p40 {
+    height: 30px;
+    width: 400px;
+    background-color: #003161;
+}
+
+#p35 {
+    height: 30px;
+    width: 350px;
+    background-color: #003161;
+}
+#p25 {
+    height: 30px;
+    width: 250px;
+    background-color: #003161;
+    
+}
+
+.skill-fill {
+    color: #e7dfd8;
+    display: flex;
+    align-items: center;
+
+}
+
+#kyakaru {
+    padding-left: 900px;
+    color: #231f20;
+    font-weight: bold;
+    display: flex;
+    font-size: 18px;
+    justify-content: center;
+}
+
+#maimarjau1 {
+    padding-left: 10px;
+    margin-right: 55px;
+}
+#maimarjau2 {
+    padding-left: 10px;
+    margin-right: 70px;
+}
+#maimarjau3 {
+    padding-left: 10px;
+}
+#maimarjau4 {
+    padding-left: 10px;
+    margin-right: 95px;
+}
+#maimarjau5 {
+    padding-left: 10px;
+    margin-right: 35px;
+}
+#graph {
+    margin-bottom: 70px;
+}
+
+#secondpage {
+    margin-bottom: 200px;
+}
+
+.projects {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+
+    width: 1300px;
+}
+.project-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+}
+.projects button {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+#simon {
+    height: 100%;
+    width: 100%;
+   object-fit: contain;
+}
+
+#thirdpage {
+  display: flex;
+  flex-direction: row;
+  align-items: center; 
+  justify-content: center;
+  border: 1px solid #231f20;
+  width: 1300px;
+    margin: 0 auto;
+
+}
+
+#projecttext {
+    font-weight: 650;
+    font-size: 350%;
+    padding-left: 40px;
+    margin-bottom: 150px;
+}
+
+.project-details {
+    width: 245px;
+    height: 160px;
+}
+
+.project-item:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.project-button:hover {
+    cursor: pointer;
+    opacity: 70%;
+}
+
+#fourthpage {
+    width: 1280px;
+    margin: 0 auto; 
+    border: 1px solid #231f20;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Horizontally centers the content inside the div */
+    gap: 20px;
+}
+
+
+.contact-content {
+    width: 100%; /* Ensures content takes full width */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligns content to the left */
+    gap: 20px; /* Space between intro, form, and social links */
+}
+
+.contact-intro {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 600px; /* Limits form width for better readability */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between form groups */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1em;
+    background-color: #f8f5f1; /* Lighter background for inputs */
+    color: #231f20;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #003161; /* Highlight border on focus */
+    box-shadow: 0 0 5px rgba(0, 49, 97, 0.3);
+}
+
+.submit-button {
+    background-color: #003161;
+    color: #e7dfd8;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    align-self: flex-start; /* Aligns button to the left */
+}
+
+.submit-button:hover {
+    background-color: #00254c; /* Slightly darker on hover */
+    transform: translateY(-2px); /* Slight lift on hover */
+}
+
+.social-connect {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.social-connect p {
+    font-size: 1.1em;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Reusing the .intro-connect styles for social icons */
+.intro-connect { /* Existing styles from firstpage, adjust as needed if different */
+    display: flex;
+    gap: 15px; /* Space between social icons */
+    margin-top: 0; /* Resetting specific margin if applied from firstpage */
+}
+
+.intro-connect a img {
+    width: 40px;
+    height: 40px;
+    padding: 0; /* Remove padding if applied elsewhere */
+    margin: 0;
+    transition: transform 0.2s ease;
+}
+
+.intro-connect a img:hover {
+    transform: scale(1.1); /* Zoom effect on social icons */
+}
+
+#thirdpage {
+    margin-bottom: 200px;
+}
+
+
+#fourthpage h2{
+    font-weight: 650;
+    font-size: 350%;
+    padding-left: 40px;
+
+}
+
+#fourthpage {
+        margin-bottom: 50px;
+}
+
+h4 {
+    text-align: center;
+}
